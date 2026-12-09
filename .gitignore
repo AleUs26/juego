@@ -1,0 +1,14 @@
+# Archivos compilados de Java
+bin/
+build/
+*.class
+
+# Archivos temporales de compilacion
+sources.txt
+
+# Configuracion de IDE
+.idea/
+.vscode/
+
+# Archivos auxiliares de macOS
+.DS_Store
