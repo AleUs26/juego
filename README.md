@@ -125,4 +125,4 @@ Las pruebas revisan la caída de fichas, columnas llenas, las cuatro direcciones
 
 El código se puede publicar en GitHub o GitLab. Una vez creado el repositorio, se puede pegar aquí su dirección:
 
-`Enlace del repositorio: [agregar URL]`
+Enlace del repositorio: https://github.com/AleUs26/juego
